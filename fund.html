@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>基金研究工作台</title>
+  <script>
+    const entry = location.pathname.match(/\/(fund|compare)\.html$/)?.[1];
+    const hostPath = "/fund-research-dashboard/";
+    location.replace(hostPath + (entry ? entry + ".html" : "") + location.search + location.hash);
+  </script>
+</head>
+<body>
+  <a href="/fund-research-dashboard/">打开基金研究工作台</a>
+</body>
+</html>
